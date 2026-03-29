@@ -481,10 +481,3 @@ Commits are listed from oldest to newest within each release grouping.
 | `bfe62b3` | Issue #60 |
 | `7252695` | Update to v0.1.0-alpha.5 |
 | `1f2de0e` | Update to v0.1.0-alpha.5 |
-
-### Towards v0.1.0
-
-| Commit | Message |
-|---|---|
-| `fcd26a1` | Implement unified layout |
-| `9aa2ee9` | Implement unified layout (#78) |
