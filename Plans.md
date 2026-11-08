@@ -1,0 +1,9 @@
+# Plans
+
+The technical design approved for each issue before it was implemented, newest issue first. Plans are published here when they are approved. A page is the plan as approved and is not kept up to date afterwards; re-planning an issue replaces its page, and the page's history keeps every earlier version.
+
+The [Roadmap](https://github.com/aellington89/finance-stack/wiki/Roadmap) groups the open issues by phase.
+
+| Issue | Plan | Approved |
+|---|---|---|
+| [#347](https://github.com/aellington89/finance-stack/issues/347) | [deploy.sh refreshes the stack definition on upgrade](https://github.com/aellington89/finance-stack/wiki/Plan-Issue-347) | 2026-10-08 |
