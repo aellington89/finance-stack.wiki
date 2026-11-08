@@ -15,7 +15,7 @@ page.
 For the authoritative, per-issue record see
 [`CHANGELOG.md`](https://github.com/aellington89/finance-stack/blob/master/CHANGELOG.md);
 for how milestones map to versions, see
-[`docs/roadmap.md`](https://github.com/aellington89/finance-stack/blob/master/docs/roadmap.md).
+[`docs/roadmap.md`](https://github.com/aellington89/finance-stack/blob/0088e93/docs/roadmap.md).
 
 ---
 
@@ -55,7 +55,7 @@ authentication at all — anyone who could reach the port could read and delete
 every record. Closing that, and the work that had to sit around it (least-
 privilege database roles, backups, audit logging, observability, secret
 management, edge hardening), is what the `0.2` → `1.0` line is about. As
-[`docs/roadmap.md`](https://github.com/aellington89/finance-stack/blob/master/docs/roadmap.md#what-v100-means-here)
+[`docs/roadmap.md`](https://github.com/aellington89/finance-stack/blob/0088e93/docs/roadmap.md#what-v100-means-here)
 puts it, for an app like this **`1.0.0` is a safety and stability commitment —
 "log in, don't lose your data, expose it safely" — not a feature-completeness
 claim.** Budgets, forecasting, search and receipts were never inside the 1.0
@@ -608,7 +608,7 @@ can rebase its own branch onto a tree that already compiles.
 Primary issues per release, for navigation. See
 [`CHANGELOG.md`](https://github.com/aellington89/finance-stack/blob/master/CHANGELOG.md)
 for the complete, per-bullet record and
-[`docs/roadmap.md`](https://github.com/aellington89/finance-stack/blob/master/docs/roadmap.md#per-issue-mapping)
+[`docs/roadmap.md`](https://github.com/aellington89/finance-stack/blob/0088e93/docs/roadmap.md#per-issue-mapping)
 for the full milestone-to-version mapping.
 
 | Version | Primary issues |

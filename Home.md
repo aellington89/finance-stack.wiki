@@ -7,16 +7,13 @@ and a verified deployment path. See the
 [repository README](https://github.com/aellington89/finance-stack/blob/master/README.md)
 for the stack and getting started.
 
-## Planning
+## Plans
 
-- [Roadmap](https://github.com/aellington89/finance-stack/wiki/Roadmap)
-  — how milestones map to release versions, what v1.0.0 means, and every open
-  issue grouped by phase.
 - [Plans](https://github.com/aellington89/finance-stack/wiki/Plans)
   — the technical design approved for each issue before it was implemented,
-  newest first.
+  newest first. Each plan has its own page, named `Plan Issue <N>`.
 
-## Development History
+## History
 
 - [Development History](https://github.com/aellington89/finance-stack/wiki/Development-History)
   — the released series, **v0.1.0 → v1.0.0**: what shipped in each release, the
@@ -25,7 +22,11 @@ for the stack and getting started.
   — the pre-alpha infrastructure work and the `v0.1.0-alpha.1` – `v0.1.0-alpha.5`
   application buildout.
 
-## Also useful
+## Elsewhere
 
+- [Projects](https://github.com/aellington89/finance-stack/projects)
+  — the roadmaps: what is planned and what is in flight.
 - [CHANGELOG.md](https://github.com/aellington89/finance-stack/blob/master/CHANGELOG.md)
   — the authoritative, per-issue release record.
+- [Documentation](https://github.com/aellington89/finance-stack/blob/master/docs/README.md)
+  — the operational and reference guides in the repository's `docs/` folder.
