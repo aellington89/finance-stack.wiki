@@ -15,6 +15,9 @@ for the stack and getting started.
 
 ## History
 
+- [Development History 1.x](https://github.com/aellington89/finance-stack/wiki/Development-History-1.x)
+  — the **1.x** series: v1.0.1 → v1.2.0 and the work since, written as it
+  lands.
 - [Development History](https://github.com/aellington89/finance-stack/wiki/Development-History)
   — the released series, **v0.1.0 → v1.0.0**: what shipped in each release, the
   phases on the road to 1.0, and the key implementation decisions.

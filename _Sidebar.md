@@ -4,6 +4,7 @@
 - [All plans](https://github.com/aellington89/finance-stack/wiki/Plans)
 
 **History**
+- [Development History 1.x](https://github.com/aellington89/finance-stack/wiki/Development-History-1.x)
 - [Development History](https://github.com/aellington89/finance-stack/wiki/Development-History)
 - [Alpha Development History](https://github.com/aellington89/finance-stack/wiki/Alpha-Development-History)
 
