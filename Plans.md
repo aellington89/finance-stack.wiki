@@ -8,3 +8,4 @@ The [Roadmap](https://github.com/aellington89/finance-stack/wiki/Roadmap) groups
 |---|---|---|
 | [#347](https://github.com/aellington89/finance-stack/issues/347) | [deploy.sh refreshes the stack definition on upgrade](https://github.com/aellington89/finance-stack/wiki/Plan-Issue-347) | 2026-10-08 |
 | [#193](https://github.com/aellington89/finance-stack/issues/193) | [Adopt `react-hooks/set-state-in-effect` and drop the `eslint-plugin-react-hooks` pin](https://github.com/aellington89/finance-stack/wiki/Plan-Issue-193) | 2026-10-08 |
+| [#143](https://github.com/aellington89/finance-stack/issues/143) | [Pure, tested hierarchy builds for Net Worth Drivers and Asset Performance](https://github.com/aellington89/finance-stack/wiki/Plan-Issue-143) | 2026-11-04 |
