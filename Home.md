@@ -15,7 +15,7 @@ for the stack and getting started.
 
 ## History
 
-- [Development History 1.x](https://github.com/aellington89/finance-stack/wiki/Development-History-1.x)
+- [Development History v1](https://github.com/aellington89/finance-stack/wiki/Development-History-v1)
   — the **1.x** series: v1.0.1 → v1.2.0 and the work since, written as it
   lands.
 - [Development History](https://github.com/aellington89/finance-stack/wiki/Development-History)

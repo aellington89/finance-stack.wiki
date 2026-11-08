@@ -11,7 +11,7 @@ The earlier alpha phase — the pre-alpha infrastructure work and the
 separately on the
 [Alpha Development History](https://github.com/aellington89/finance-stack/wiki/Alpha-Development-History)
 page. Releases after v1.0.0 continue on
-[Development History 1.x](https://github.com/aellington89/finance-stack/wiki/Development-History-1.x).
+[Development History v1](https://github.com/aellington89/finance-stack/wiki/Development-History-v1).
 
 For the authoritative, per-issue record see
 [`CHANGELOG.md`](https://github.com/aellington89/finance-stack/blob/master/CHANGELOG.md);
@@ -629,6 +629,6 @@ for the full milestone-to-version mapping.
 ---
 
 _This page covers v0.1.0 through v1.0.0. The 1.x series continues on
-[Development History 1.x](https://github.com/aellington89/finance-stack/wiki/Development-History-1.x). For the pre-alpha infrastructure work and
+[Development History v1](https://github.com/aellington89/finance-stack/wiki/Development-History-v1). For the pre-alpha infrastructure work and
 the alpha application buildout, see
 [Alpha Development History](https://github.com/aellington89/finance-stack/wiki/Alpha-Development-History)._
