@@ -230,6 +230,7 @@ be made. See [What v1.0.0 means here](#what-v100-means-here).
 - [#269](https://github.com/aellington89/finance-stack/issues/269) `transaction_categories`' identity sequence is named `transaction_type_categories_…`; the guessable name matches nothing *(new — from #178)*
 - [#271](https://github.com/aellington89/finance-stack/issues/271) `transaction_types` id 9 ships as `Accrued Amoritized Interest` — *amortized* is misspelled *(new — from #109)*
 - ✅ [#273](https://github.com/aellington89/finance-stack/issues/273) `importer/parsers/paystubs.py` hardcodes 17 lookup ids; five categories and the pay account are absent from the test fixture *(new — from #109)*
+- [#396](https://github.com/aellington89/finance-stack/issues/396) Move the roadmap to the wiki, and publish each approved plan there *(new)*
 
 > **#273 is importer hardening's real prerequisite.** #124 and #132 above treat
 > the importer as a service to make idempotent and containerize; #273 is the data
